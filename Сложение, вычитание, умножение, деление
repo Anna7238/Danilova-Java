@@ -9,7 +9,7 @@ public static void main(String[] args) {
   int a = scan.nextInt();
   System.out.println("Введите второе значение:");
   int b = scan.nextInt();
-  int result;
+  double result;
   System.out.println("Введите знак:");
   String znak = scan.nextLine();
   znak = scan.nextLine();
@@ -31,7 +31,7 @@ public static void main(String[] args) {
     if (b == 0)
       System.out.println ("Деление на 0 запрещено");
     else {
-      result= a/b;
+      result= (double) a/b;
       System.out.println ("Результат: " + result);
     }
      break;
