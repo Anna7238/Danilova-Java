@@ -1,20 +1,24 @@
 import java.util.Scanner;
 
-public class NumberOperations {
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+public class Main {
 
-        System.out.print("Введите число a: ");
-        int a = scanner.nextInt();
+public static void main(String[] args) {
 
-        System.out.print("Введите число b: ");
-        int b = scanner.nextInt();
+  Scanner scan = new Scanner (System.in);
+  System.out.println("Введите первое значение:");
+  int a = scan.nextInt();
+  System.out.println("Введите второе значение:");
+  int b = scan.nextInt();
 
-        // Сравнение
-        if (a > b) {
-            System.out.println("a > b");
-        } else if (a < b) {
-            System.out.println("a < b");
-        } else {
-            System.out.println("a = b");
-        }
+  if (a>b) {
+    System.out.println ("a>b");
+  }
+  else if (a<b) {
+    System.out.println ("a<b");
+  }
+  else {
+    System.out.println ("a=b");
+  }
+
+}
+}
